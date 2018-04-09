@@ -1,1 +1,3 @@
-Welcome to the NCRFpp wiki!
+Welcome to the NCRF++ wiki!
+
+More details will be updated soon.
